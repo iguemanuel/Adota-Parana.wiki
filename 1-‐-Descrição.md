@@ -3,7 +3,7 @@
 ***
 Adota Paraná é um sistema que permitirá aos usuários realizar o processo de adoção e doação de animais domésticos. Criado com o objetivo de facilitar a adoção e a divulgação de animais que precisam de um lar, o projeto surge como uma iniciativa social para reduzir o número de animais abandonados.
 
-Este é um tema que merece maior atenção da população, considerando que aproximadamente 25% dos animais no Brasil estão em situação de rua, segundo dados da [https://www.mars.com/pt-br/news-and-stories/press-releases-statements/1-em-cada-3-animais-de-estimacao-esta-desabrigado-de]( Mars Petcare.)
+Este é um tema que merece maior atenção da população, considerando que aproximadamente 25% dos animais no Brasil estão em situação de rua, segundo dados da [Mars Petcare](https://www.mars.com/pt-br/news-and-stories/press-releases-statements/1-em-cada-3-animais-de-estimacao-esta-desabrigado-de)
 
 ***
 ## Descrição do Sistema
