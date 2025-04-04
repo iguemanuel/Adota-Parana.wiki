@@ -10,11 +10,8 @@ Este é um tema que merece maior atenção da população, considerando que apro
 O Adota Paraná disponibiliza um conjunto de funcionalidades que facilitam o processo de adoção de um animal. Entre os principais recursos do sistema, destacam-se:
 
 * Cadastro de usuários (ONGs ou cidadãos comuns)
-
 * Cadastro de animais para adoção
-
 * Listagem pública de animais disponíveis
-
 * Formulário de interesse para adoção
 
 Além disso, os usuários e ONGs poderão:
