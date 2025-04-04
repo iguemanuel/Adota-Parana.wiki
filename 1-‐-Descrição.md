@@ -30,4 +30,4 @@ Com a implementação deste projeto, espera-se impactar positivamente a cidade d
 * Docker e Docker Compose
 * PHP
 * Vue
-* Tailwind CSS
+* Vuetify
