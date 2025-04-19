@@ -8,6 +8,6 @@ Saiba mais:
 
 <br>
 
-* **01 -** [Descrição](https://github.com/iguemanuel/AdotaParana/wiki/1.-Descri%C3%A7%C3%A3o)
-* **02 -** [Diagrama de Atividades](https://github.com/iguemanuel/AdotaParana/wiki/2.-Diagrama-de-Atividades)
+* 01 - [Descrição](https://github.com/iguemanuel/AdotaParana/wiki/1.-Descri%C3%A7%C3%A3o)
+* 02 - [Diagrama de Atividades](https://github.com/iguemanuel/AdotaParana/wiki/2.-Diagrama-de-Atividades)
 
