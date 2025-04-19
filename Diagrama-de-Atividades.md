@@ -6,6 +6,10 @@
 Aqui você encontrará um vídeo com a explicação geral do funcionamento do app e dos fluxogramas apresentados abaixo.
 Sobre os Diagramas e Atividades
 
+* Postagem para adoção
+* Solicitar adoção
+* Reportar publicação
+
 ### O Adota Paraná foca inicialmente em três funcionalidades principais:
 
 1. Postagem para adoção
