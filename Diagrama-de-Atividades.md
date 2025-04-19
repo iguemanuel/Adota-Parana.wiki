@@ -14,6 +14,8 @@ Sobre os Diagramas e Atividades
 
 Abaixo estão os fluxogramas que ilustram cada uma dessas funcionalidades, e acima você pode conferir um vídeo explicativo detalhando cada uma delas.
 
+***
+
 1. Postagem para adoção
 
 <img width="3008" alt="Postagem para adoção" src="https://github.com/user-attachments/assets/ff8531c0-01b4-4869-9dd0-2a159821ad55" />
