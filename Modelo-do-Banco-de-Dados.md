@@ -1,7 +1,7 @@
 ## Vídeo
 Explicativo
 
-## Sobre o Modelo do Banco de Dados
+## Modelo do Banco de Dados
 O modelo do banco de dados foi desenvolvido para atender às funcionalidades principais do Adota Paraná, um sistema voltado à adoção e doação de animais domésticos. Ele foi estruturado para oferecer suporte eficiente às operações do sistema, incluindo:
 
 * Cadastro e gerenciamento de usuários;
