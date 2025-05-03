@@ -7,4 +7,5 @@ Saiba mais:
 1.  - [Descrição](https://github.com/iguemanuel/AdotaParana/wiki/1.-Descri%C3%A7%C3%A3o)
 2.  - [Mantenedores](https://github.com/iguemanuel/AdotaParana/wiki/2.-Mantenedores)
 3.  - [Diagrama de Atividades](https://github.com/iguemanuel/AdotaParana/wiki/3.-Diagrama-de-Atividades)
+4.  - [Modelo do Banco de Dados](https://github.com/iguemanuel/AdotaParana/wiki/Modelo-do-Banco-de-Dados/_edit)
 
