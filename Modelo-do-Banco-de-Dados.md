@@ -11,5 +11,7 @@ O modelo do banco de dados foi desenvolvido para atender às funcionalidades pri
 * Moderação de postagens, garantindo conformidade das publicações.
 
 ## Modelo
-![Captura de tela 2025-05-03 002603](https://github.com/user-attachments/assets/37bcb52a-ef49-4cf6-b224-5d330ab20b52)
+
+![Captura de tela 2025-05-03 020008](https://github.com/user-attachments/assets/b6a0ec7d-9cce-469a-a3de-65c3e571943f)
+
 https://dbdiagram.io/d/Adota-Parana-68057d471ca52373f5aaa5bd
