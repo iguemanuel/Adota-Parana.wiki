@@ -5,9 +5,7 @@ Explicativo
 O modelo do banco de dados foi desenvolvido para atender às funcionalidades principais do Adota Paraná, um sistema voltado à adoção e doação de animais domésticos. Ele foi estruturado para oferecer suporte eficiente às operações do sistema, incluindo:
 
 * Cadastro e gerenciamento de usuários;
-
 * Registro e acompanhamento de animais disponíveis para adoção ou doação;
-
 * Moderação de postagens, garantindo conformidade das publicações.
 
 ## Modelo
