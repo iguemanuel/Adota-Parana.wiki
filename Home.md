@@ -8,5 +8,5 @@ Saiba mais:
 2.  - [Mantenedores](https://github.com/iguemanuel/AdotaParana/wiki/2.-Mantenedores)
 3.  - [Diagrama de Atividades](https://github.com/iguemanuel/AdotaParana/wiki/3.-Diagrama-de-Atividades)
 4.  - [Modelo do Banco de Dados](https://github.com/iguemanuel/AdotaParana/wiki/4.-Modelo-do-Banco-de-Dados)
-5.1. - [Autenticação: Área administrativa e Área do usuário](https://github.com/iguemanuel/adota-parana/wiki/5.1-%E2%80%90-Autentica%C3%A7%C3%A3o:-%C3%81rea-administrativa-e-%C3%81rea-do-usu%C3%A1rio) 
+5.1.- [Autenticação: Área administrativa e Área do usuário](https://github.com/iguemanuel/adota-parana/wiki/5.1-%E2%80%90-Autentica%C3%A7%C3%A3o:-%C3%81rea-administrativa-e-%C3%81rea-do-usu%C3%A1rio) 
 
